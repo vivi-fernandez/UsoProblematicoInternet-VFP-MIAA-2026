@@ -2,7 +2,7 @@
 
 **Universidad Icesi · Especialización en Inteligencia Artificial Aplicada**  
 **Asignatura:** Proyecto I de Innovación IA  
-**Autora:** [Viviana Fernández Payán](https://github.com/vivianaf926)  
+**Autora:** [Viviana Fernández Payán](https://github.com/vivi-fernandez)  
 **Estado:** entregas 1, 2 y 3 documentadas; evaluación final interna ejecutada y reproducible.
 
 ## Resumen del proyecto
